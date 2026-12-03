@@ -1,5 +1,0 @@
-
-[API] Генерируем ключ для корзины
-[API] Ключ получен: pk_4b5534d8b1e4bfe1527684234dc0bdce676a40a2cfc0bc62e0cbc502f070df23
-[API] Удаляем товар: prod_01M8TPNHBY0R4DRSF0ZG6SRZ0R
-[API] Товар prod_01M8TPNHBY0R4DRSF0ZG6SRZ0R удален!
