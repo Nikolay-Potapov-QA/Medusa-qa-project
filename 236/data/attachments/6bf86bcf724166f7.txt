@@ -1,0 +1,5 @@
+
+[API] Генерируем ключ для корзины
+[API] Ключ получен: pk_7301f56df85803666d7fa8e46dedfb4f8a49e294daf3c9014deb703ac599e08b
+[API] Удаляем товар: prod_01M911ZNJQQ22XQ5RGH6T65GYY
+[API] Товар prod_01M911ZNJQQ22XQ5RGH6T65GYY удален!
