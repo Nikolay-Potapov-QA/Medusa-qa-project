@@ -1,5 +1,0 @@
-
-[API] Генерируем ключ для корзины
-[API] Ключ получен: pk_233093eaa31327c7d8eb14b35ef0a6df86bf5db54d1ca61db642737d0d880694
-[API] Удаляем товар: prod_01M999F8M5XF5HPT38FYCPS25R
-[API] Товар prod_01M999F8M5XF5HPT38FYCPS25R удален!

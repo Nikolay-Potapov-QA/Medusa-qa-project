@@ -1,3 +1,0 @@
-
-[API] Генерируем ключ для корзины
-[API] Ключ получен: pk_0d216bfad3eb1ffebdc7e4fda6d4833b9fb56053b028d06f0c0a18d98bbe608a
