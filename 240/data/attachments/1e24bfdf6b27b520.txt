@@ -1,5 +1,0 @@
-
-[API] Генерируем ключ для корзины
-[API] Ключ получен: pk_e77d00faf6fa8bf751bd5ac216408960074e7d690d0e4daae5381c95f894abce
-[API] Удаляем товар: prod_01M9HDZBFTEHX1JM1YDJ159PEP
-[API] Товар prod_01M9HDZBFTEHX1JM1YDJ159PEP удален!
