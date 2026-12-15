@@ -1,0 +1,5 @@
+
+[API] Генерируем ключ для корзины
+[API] Ключ получен: pk_f64722afebc7cf240094c9a33775f005c879800d565ceb94db1bfa4598a205ca
+[API] Удаляем товар: prod_01M9W4BG4MT64WPV91PC8HNDAG
+[API] Товар prod_01M9W4BG4MT64WPV91PC8HNDAG удален!
