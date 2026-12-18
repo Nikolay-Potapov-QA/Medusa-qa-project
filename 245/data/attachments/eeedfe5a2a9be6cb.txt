@@ -1,5 +1,0 @@
-
-[API] Генерируем ключ для корзины
-[API] Ключ получен: pk_37ba679b4aa6172951e53118ad473b40f65e617a8d85e0b78d94d8bd42896e25
-[API] Удаляем товар: prod_01MA2A2NKHV060HJPT3WJE0049
-[API] Товар prod_01MA2A2NKHV060HJPT3WJE0049 удален!
