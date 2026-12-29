@@ -1,0 +1,5 @@
+
+[API] Генерируем ключ для корзины
+[API] Ключ получен: pk_3c20f19a6fdcca18f60ab3c2a039a9b8c6f1592b0b2caf3be2566ecac3db03b6
+[API] Удаляем товар: prod_01MB1BM2DBE6EXNBENQVS7TC95
+[API] Товар prod_01MB1BM2DBE6EXNBENQVS7TC95 удален!
