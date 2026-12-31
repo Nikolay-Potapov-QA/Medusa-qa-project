@@ -1,5 +1,0 @@
-
-[API] Генерируем ключ для корзины
-[API] Ключ получен: pk_cf8910bd80c788b6fc4b0b4c4cfebbbbd7e02c2d3ea2ee565c50fce9c8068e91
-[API] Удаляем товар: prod_01MB3XBKNH319Y0PT118ECX9M8
-[API] Товар prod_01MB3XBKNH319Y0PT118ECX9M8 удален!
