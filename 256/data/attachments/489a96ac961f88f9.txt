@@ -1,0 +1,5 @@
+
+[API] Генерируем ключ для корзины
+[API] Ключ получен: pk_11eb5264dff95fb427ed1d1ebe66af3483fb4ebc804bcbb60b514e74fd7cfc61
+[API] Удаляем товар: prod_01MB936SX3224ME8C4T5C4BP8E
+[API] Товар prod_01MB936SX3224ME8C4T5C4BP8E удален!
